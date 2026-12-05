@@ -1,0 +1,12 @@
+# Build do CMake (CLion)
+cmake-build*/
+build/
+
+# Configuração local com senha: copie config.example.json para config.json
+config.json
+
+# IDE
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/shelf/
+.idea/claudeCode*.xml

@@ -1,0 +1,8 @@
+{
+    "database": {
+        "connection_string": "host=SEU_HOST port=5432 dbname=orion_payments user=postgres password=TROQUE_AQUI"
+    },
+    "cache": {
+        "refresh_interval_sec": 30
+    }
+}
