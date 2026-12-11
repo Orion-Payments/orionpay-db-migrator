@@ -1,0 +1,5 @@
+cmake-build-*/
+build/
+.git/
+.idea/
+*.log
